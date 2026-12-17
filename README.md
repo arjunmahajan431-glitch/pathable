@@ -379,16 +379,6 @@ has not been reviewed by an accessibility professional or a wheelchair user.
 - [`docs/BLOCKERS.md`](docs/BLOCKERS.md) - what is unverified and what the student must
   supply.
 
-## Before submitting
-
-1. Confirm Woodbury and Saint Paul are the cities you want, and collect your own field
-   audit in one of them.
-2. Run `make check`, `make e2e`, and `make evaluate` on your machine; fix what fails.
-   The evaluation now writes one report per city.
-3. Do not quote sample-audit results as a finding. Do not claim accessibility.
-
-This project is not legal, medical, or engineering advice.
-
 ## License
 
 MIT. See [LICENSE](LICENSE). OpenStreetMap data, map tiles, Nominatim, and elevation data
